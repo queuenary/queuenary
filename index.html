@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="QueueNary watches supported retailer queues from Firefox's sidebar and alerts you when it is your turn."
+  >
+  <meta name="theme-color" content="#0D0D0F">
+  <title>QueueNary - Your queues, one calm sidebar</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="#top" aria-label="QueueNary home">
+        <img src="assets/icons/icon-48.png" alt="" width="32" height="32">
+        <span>QueueNary</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#product">Product</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="theme-toggle" title="Toggle light theme">
+          <span class="visually-hidden">Use light theme</span>
+          <input type="checkbox" id="theme-toggle">
+          <span class="theme-toggle-track" aria-hidden="true">
+            <span class="theme-toggle-thumb"></span>
+          </span>
+        </label>
+        <a
+          class="button button-compact"
+          href="https://addons.mozilla.org/firefox/addon/queuenary/"
+          data-install-link
+        >Add to Firefox</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div
+        class="hero-product-background"
+        role="img"
+        aria-label="QueueNary sidebar showing active retailer queue outlooks"
+      ></div>
+      <div class="hero-inner page-width">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Firefox sidebar queue monitor
+          </div>
+          <h1 id="hero-title">QueueNary</h1>
+          <p class="hero-lede">
+            Keep high-demand retailer queues visible without keeping them front
+            and center. QueueNary organizes every wait and lets you know when it
+            is time to act.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="button button-primary"
+              href="https://addons.mozilla.org/firefox/addon/queuenary/"
+              data-install-link
+            >Get QueueNary</a>
+            <span class="button button-coming-soon" aria-disabled="true">
+              Chrome coming soon
+            </span>
+          </div>
+          <ul class="hero-meta" aria-label="Release information">
+            <li>Version 0.9.0</li>
+            <li>Firefox desktop</li>
+            <li>Local-first</li>
+          </ul>
+        </div>
+
+      </div>
+      <a class="hero-next" href="#signal-strip">
+        <span>Scroll down</span>
+        <strong aria-hidden="true">&#8595;</strong>
+      </a>
+    </section>
+
+    <section class="signal-strip" id="signal-strip" aria-label="QueueNary principles">
+      <div class="page-width signal-strip-inner">
+        <span>One sidebar</span>
+        <span>More retailers coming</span>
+        <span>No queue bypasses</span>
+        <span>No telemetry</span>
+      </div>
+    </section>
+
+    <section class="feature-section section page-width" aria-labelledby="feature-title">
+      <div class="section-heading reveal">
+        <p class="section-kicker">The useful part of waiting</p>
+        <h2 id="feature-title">Built for real queue days.</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-index">01</span>
+          <h3>Retailer-aware outlooks</h3>
+          <p>
+            See predicted timing, ticket likelihood, estimate movement, and
+            active queues together.
+          </p>
+          <div class="feature-signal feature-signal-gold">
+            <span>Admission mix</span>
+            <span>4 not likely</span>
+          </div>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="feature-index">02</span>
+          <h3>Attention only when earned</h3>
+          <p>
+            Keep the sidebar passive or let QueueNary notify and focus the right
+            tab when a queue becomes actionable.
+          </p>
+          <div class="feature-status">
+            <i aria-hidden="true"></i>
+            Your turn
+          </div>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="feature-index">03</span>
+          <h3>Readable at every width</h3>
+          <p>
+            The dashboard adapts as Firefox narrows the sidebar, keeping queue
+            details intact.
+          </p>
+          <div class="feature-widths" aria-hidden="true">
+            <span>200</span>
+            <span>300</span>
+            <span>420</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-section section" id="product" aria-labelledby="product-title">
+      <div class="page-width product-layout">
+        <div class="product-copy reveal">
+          <p class="section-kicker">The actual extension</p>
+          <h2 id="product-title">Quiet when nothing is happening. Precise when it matters.</h2>
+          <p>
+            QueueNary turns raw retailer queue state into a compact sidebar you
+            can scan in seconds. The outlook changes with the retailer while the
+            layout stays familiar.
+          </p>
+
+          <div class="product-tabs" role="tablist" aria-label="Product screenshots">
+            <button
+              type="button"
+              class="product-tab active"
+              id="queues-preview-tab"
+              role="tab"
+              aria-selected="true"
+              aria-controls="queues-preview"
+              data-shot-target="queues-preview"
+            >Queues</button>
+            <button
+              type="button"
+              class="product-tab"
+              id="settings-preview-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="settings-preview"
+              tabindex="-1"
+              data-shot-target="settings-preview"
+            >Settings</button>
+          </div>
+
+          <div class="product-detail" id="queues-preview-copy">
+            <strong>Queue outlooks without false certainty</strong>
+            <p>
+              Compare predicted times, admission likelihoods, recent estimate
+              movement, and every active ticket in one place.
+            </p>
+          </div>
+          <div class="product-detail" id="settings-preview-copy" hidden>
+            <strong>Your preferred level of attention</strong>
+            <p>
+              Choose notifications, tab focus, light mode, and animated accents.
+              Reduced-motion preferences are respected automatically.
+            </p>
+          </div>
+        </div>
+
+        <div class="product-stage reveal">
+          <div class="product-stage-topbar">
+            <span>QueueNary</span>
+            <span class="stage-live-status"><i aria-hidden="true"></i> Local</span>
+          </div>
+          <div class="product-shot-wrap">
+            <div
+              class="product-shot-panel active"
+              id="queues-preview"
+              role="tabpanel"
+              aria-labelledby="queues-preview-tab"
+            >
+              <img
+                class="product-shot"
+                src="assets/screenshots/queue-dashboard.png"
+                alt="Dark QueueNary dashboard with active queue outlooks"
+              >
+            </div>
+            <div
+              class="product-shot-panel"
+              id="settings-preview"
+              role="tabpanel"
+              aria-labelledby="settings-preview-tab"
+              hidden
+            >
+              <img
+                class="product-shot"
+                src="assets/screenshots/settings-light.png"
+                alt="Light QueueNary settings with notification, focus, theme, and motion controls"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="product-privacy" id="privacy">
+          <div class="product-privacy-copy reveal">
+            <p class="section-kicker">Local by design</p>
+            <h3>Your queue data stays on your device.</h3>
+            <p>
+              QueueNary reads queue information already delivered to your own
+              browser tabs. There is no tracking service, account, or remote log.
+            </p>
+          </div>
+
+          <dl class="privacy-facts reveal">
+            <div>
+              <dt>Analytics</dt>
+              <dd>None</dd>
+            </div>
+            <div>
+              <dt>Accounts</dt>
+              <dd>Not required</dd>
+            </div>
+            <div>
+              <dt>Queue storage</dt>
+              <dd>Your device</dd>
+            </div>
+            <div>
+              <dt>Checkout automation</dt>
+              <dd>Never</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section page-width" id="faq" aria-labelledby="faq-title">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Good to know</p>
+        <h2 id="faq-title">A few direct answers.</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <details>
+          <summary>Does QueueNary improve my place in line?</summary>
+          <p>No. It monitors and summarizes queue state without bypassing or manipulating the queue.</p>
+        </details>
+        <details>
+          <summary>How are active queues kept current?</summary>
+          <p>When a supported queue requires it, QueueNary refreshes the existing retailer tab while its ticket is pending.</p>
+        </details>
+        <details>
+          <summary>Does it know how many people are ahead of me?</summary>
+          <p>Only when a supported retailer provides that information. QueueNary labels estimates carefully and does not invent a position.</p>
+        </details>
+        <details>
+          <summary>Which browser is supported?</summary>
+          <p>QueueNary 0.9.0 supports Firefox desktop. Chrome support is coming soon.</p>
+        </details>
+        <details>
+          <summary>Which retailers are coming next?</summary>
+          <p>Costco, Sam's Club, and MTG Secret Lair are on the planned support list.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="release-section" id="release" aria-labelledby="release-title">
+      <div class="release-accent" aria-hidden="true"></div>
+      <div class="page-width release-inner reveal">
+        <div>
+          <p class="section-kicker">Release 0.9.0</p>
+          <h2 id="release-title">Give the queue a quieter place to live.</h2>
+        </div>
+        <div class="release-actions">
+          <a
+            class="button button-primary"
+            href="https://addons.mozilla.org/firefox/addon/queuenary/"
+            data-install-link
+          >Add QueueNary to Firefox</a>
+          <span class="button button-coming-soon" aria-disabled="true">
+            Chrome coming soon
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <a class="footer-brand" href="#top">
+        <img src="assets/icons/icon-32.png" alt="" width="24" height="24">
+        <span>QueueNary</span>
+      </a>
+      <p>Made with love &lt;3 for people waiting on the internet.</p>
+      <div class="footer-links">
+        <a href="mailto:getqueuenary@gmail.com">Contact</a>
+        <a href="#privacy">Privacy</a>
+        <span>v0.9.0</span>
+      </div>
+      <p class="footer-copyright">&copy; <span id="copyright-year">2026</span> QueueNary</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
